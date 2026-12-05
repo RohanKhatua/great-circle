@@ -2,12 +2,27 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>gc-tmp</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Great Circle · why long-haul flights curve</title>
+    <meta
+      name="description"
+      content="Draw great-circle routes between airports on a globe, compare them with the straight Mercator line, and see where a twin-jet may fly under ETOPS."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:title" content="Great Circle" />
+    <meta property="og:description" content="Why long-haul flights curve, and where twin-jets may fly." />
+    <meta property="og:url" content="https://gc.rohankhatua.dev" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Mona+Sans:wdth,wght@75..125,400..900&display=swap"
+    />
   </head>
   <body>
     <div id="root"></div>
+    <noscript>Great Circle needs JavaScript to draw the map.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
